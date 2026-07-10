@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #311724;
+  background:
+    radial-gradient(circle at 18% 8%, rgba(199, 155, 104, 0.18), transparent 32rem),
+    radial-gradient(circle at 82% 16%, rgba(185, 79, 111, 0.16), transparent 28rem),
+    linear-gradient(135deg, #fffaf7 0%, #fff1ef 45%, #f8e9e6 100%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.heart-bg {
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(255, 246, 244, 0.9)),
+    url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M42 58s-18-10.6-18-23.1C24 28 29.4 24 34.8 24c3.1 0 5.7 1.4 7.2 3.7C43.5 25.4 46.1 24 49.2 24 54.6 24 60 28 60 34.9 60 47.4 42 58 42 58Z' fill='none' stroke='%23b94f6f' stroke-opacity='.12' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-blush focus-visible:ring-offset-2 focus-visible:ring-offset-petal;
+}
